@@ -5,7 +5,6 @@ const icon = toggleButton.querySelector("i");
 toggleButton.addEventListener("click", () => {
     body.classList.toggle("dark-mode");
 
-    // Alterna ícone
     if (body.classList.contains("dark-mode")) {
         icon.classList.remove("fa-sun");
         icon.classList.add("fa-moon");
